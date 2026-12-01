@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Workspace diff",
+    "description": "Adds a few lines about uncommitted workspace changes to each request; stays silent while the tree is clean.",
+    "detail": "docs/DETAIL.md"
+  }
+}

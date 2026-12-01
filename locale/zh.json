@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "工作区变动",
+    "description": "每轮请求前简短列出工作区里未提交的改动；工作区干净时不注入任何东西。",
+    "detail": "docs/DETAIL.md"
+  }
+}
